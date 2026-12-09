@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios | MOMA Diseño Industrial</title>
+<link href="css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="encabezado">
+
+<div class="logo">
+<img src="img/logo.jpg" alt="Logo MOMA" width="80">
+<h2>MOMA <small>DISEÑO INDUSTRIAL</small></h2>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="catalogo.html">Catálogo</a></li>
+<li><a href="galeria.html">Galería</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</nav>
+
+<a href="contacto.html" class="boton">Solicitar cotización</a>
+
+</header>
+
+
+<main>
+
+<!-- PRESENTACIÓN DE SERVICIOS -->
+
+<section class="hero-servicios">
+
+<h4>LO QUE HACEMOS</h4>
+
+<h1>Nuestros Servicios</h1>
+
+<p>
+Transformamos tus ideas en productos únicos
+mediante tecnología, creatividad y precisión.
+</p>
+
+</section>
+
+
+<!-- CATÁLOGO DE SERVICIOS -->
+
+<section class="servicios">
+
+<h2>Soluciones para cada idea.</h2>
+
+<p class="descripcion-servicios">
+En MOMA Diseño Industrial ofrecemos diferentes
+técnicas de fabricación y personalización
+para desarrollar proyectos creativos,
+funcionales y de alta calidad.
+</p>
+
+
+<div class="contenedor-servicios">
+
+
+<!-- SERVICIO 1 -->
+
+<article class="tarjeta-servicio">
+
+<img src="img/laser.jpg" alt="Corte y grabado láser">
+
+<div class="informacion-servicio">
+
+<h3>Corte y Grabado Láser</h3>
+
+<p>
+Realizamos cortes y grabados de alta precisión
+en diferentes materiales, ideales para
+proyectos personalizados, decoración,
+prototipos y piezas de diseño.
+</p>
+
+<a href="contacto.html">Solicitar servicio →</a>
+
+</div>
+
+</article>
+
+
+<!-- SERVICIO 2 -->
+
+<article class="tarjeta-servicio">
+
+<img src="img/sublimacion.jpg" alt="Sublimación personalizada">
+
+<div class="informacion-servicio">
+
+<h3>Sublimación Personalizada</h3>
+
+<p>
+Personalizamos productos mediante técnicas
+de sublimación, creando diseños originales
+para regalos, artículos promocionales
+y proyectos especiales.
+</p>
+
+<a href="contacto.html">Solicitar servicio →</a>
+
+</div>
+
+</article>
+
+
+<!-- SERVICIO 3 -->
+
+<article class="tarjeta-servicio">
+
+<img src="img/vinil.jpg" alt="Diseño y corte de vinil">
+
+<div class="informacion-servicio">
+
+<h3>Diseño y Corte de Vinil</h3>
+
+<p>
+Creamos diseños en vinil para decoración,
+señalización, personalización de objetos
+y aplicaciones comerciales.
+</p>
+
+<a href="contacto.html">Solicitar servicio →</a>
+
+</div>
+
+</article>
+
+
+<!-- SERVICIO 4 -->
+
+<article class="tarjeta-servicio">
+
+<img src="img/impresion.jpg" alt="Impresión de gran formato">
+
+<div class="informacion-servicio">
+
+<h3>Impresión de Gran Formato</h3>
+
+<p>
+Ofrecemos soluciones de impresión para
+proyectos gráficos, publicidad,
+presentaciones y diseños que requieren
+una excelente calidad visual.
+</p>
+
+<a href="contacto.html">Solicitar servicio →</a>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+
+<!-- SECCIÓN FINAL -->
+
+<aside class="cotizacion">
+
+<h2>¿Tienes una idea en mente?</h2>
+
+<p>
+En MOMA te ayudamos a convertir
+tus ideas en proyectos reales.
+</p>
+
+<a href="contacto.html" class="boton">
+Solicitar cotización
+</a>
+
+</aside>
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+<h3>MOMA Diseño Industrial</h3>
+
+<address>
+Tuxtla Gutiérrez, Chiapas, México
+</address>
+
+<p>© 2026 MOMA. Todos los derechos reservados.</p>
+
+</footer>
+
+</body>
+</html>
