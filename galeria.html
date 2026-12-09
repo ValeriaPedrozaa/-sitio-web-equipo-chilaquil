@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   MOMA | Galeria
+  </title>
+  <link href="../css/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <div class="wrap head">
+    <a class="brand" href="../index.html">
+     <span class="brand-icon">
+      M
+     </span>
+     <span>
+      MOMA
+      <small>
+       DISE&Ntilde;O INDUSTRIAL
+      </small>
+     </span>
+    </a>
+    <button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir men&uacute; de navegaci&oacute;n" class="menu-toggle" type="button">
+     <span>
+     </span>
+     <span>
+     </span>
+     <span>
+     </span>
+    </button>
+    <nav aria-label="Navegaci&oacute;n principal" id="menu-principal">
+     <ul>
+      <li>
+       <a href="../index.html">
+        Inicio
+       </a>
+      </li>
+      <li>
+       <a href="nosotros.html">
+        Nosotros
+       </a>
+      </li>
+      <li>
+       <a href="servicios.html">
+        Servicios
+       </a>
+      </li>
+      <li>
+       <a href="catalogo.html">
+        Cat&aacute;logo
+       </a>
+      </li>
+      <li>
+       <a href="galeria.html">
+        Galer&iacute;a
+       </a>
+      </li>
+      <li>
+       <a href="contacto.html">
+        Contacto
+       </a>
+      </li>
+     </ul>
+    </nav>
+    <a class="btn yellow" href="contacto.html">
+     ➤ Solicitar cotizaci&oacute;n
+    </a>
+   </div>
+  </header>
+  <main>
+   <section class="wrap section" id="galeria">
+    <span class="tag">
+     Galer&iacute;a
+    </span>
+    <h2>
+     Proyectos que ya
+     <br/>
+     <span class="accent">
+      son realidad.
+     </span>
+    </h2>
+    <p class="section-intro">
+     Una selecci&oacute;n visual ilustrativa de t&eacute;cnicas y productos. Toca una imagen para verla en grande.
+    </p>
+    <div class="gallery" id="galleryGrid">
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap">
+    <div class="foot">
+     <div>
+      <a class="brand" href="../index.html">
+       <span class="brand-icon">
+        M
+       </span>
+       <span>
+        MOMA
+        <small>
+         DISE&Ntilde;O INDUSTRIAL
+        </small>
+       </span>
+      </a>
+      <p>
+       Taller de corte y grabado l&aacute;ser, decoraci&oacute;n en vinil, sublimaci&oacute;n e impresi&oacute;n en tabloides. Dise&ntilde;amos y fabricamos piezas personalizadas en Tuxtla Guti&eacute;rrez, Chiapas.
+      </p>
+     </div>
+     <div>
+      <h3>
+       Navegaci&oacute;n
+      </h3>
+      <ul>
+       <li>
+        <a href="../index.html">
+         Inicio
+        </a>
+       </li>
+       <li>
+        <a href="nosotros.html">
+         Nosotros
+        </a>
+       </li>
+       <li>
+        <a href="servicios.html">
+         Servicios
+        </a>
+       </li>
+       <li>
+        <a href="catalogo.html">
+         Cat&aacute;logo
+        </a>
+       </li>
+       <li>
+        <a href="galeria.html">
+         Galer&iacute;a
+        </a>
+       </li>
+       <li>
+        <a href="contacto.html">
+         Contacto
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3>
+       Contacto
+      </h3>
+      <address>
+       Tuxtla Guti&eacute;rrez, Chiapas
+       <br/>
+       Atenci&oacute;n por WhatsApp y correo
+       <br/>
+       Lun &mdash; S&aacute;b &middot; Previa cita
+      </address>
+     </div>
+    </div>
+    <p class="copyright">
+     &copy; 2026 MOMA Dise&ntilde;o Industrial &middot; Maqueta acad&eacute;mica basada en el contenido proporcionado.
+    </p>
+   </div>
+  </footer>
+  <div aria-label="Vista ampliada" aria-modal="true" class="lightbox" id="lightbox" role="dialog">
+   <button aria-label="Cerrar" class="close" type="button">
+    &times;
+   </button>
+   <img alt="Imagen ampliada" id="largeImage"/>
+  </div>
+  <script>
+   const photos=['photo-1513519245088-0e12902e5a38','photo-1549465220-1a8b9238cd48','photo-1503342217505-b0a15ec3261c','photo-1514228742587-6b1558fcca3d','photo-1606761568499-6d2451b23c66','photo-1497366754035-f200968a6e72','photo-1490312278390-ab64016e0aa9','photo-1544816155-12df9643f363','photo-1486406146926-c627a92ad1ab'];
+const url=(id,w=750)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=85`;
+const products=[['Grabado láser','Medallas','Medallas grabadas y troqueladas con diseño personalizado para eventos y competencias.'],['Premium','Reconocimientos','Placas y trofeos en madera, acrílico y metal para premiar los logros que importan.'],['Sublimación','Playeras','Textiles sublimados con colores permanentes, ideales para uniformes y promociones.'],['Sublimación','Vasos y tazas','Artículos personalizados en cerámica y metal, perfectos para regalos y marcas.'],['A medida','Artículos personalizados','Llaveros, etiquetas, emblemas y piezas únicas cortadas y grabadas a tu medida.'],['Vinil','Señalización y vinil','Rotulación, decoración de espacios y branding vehicular con vinil de alto rendimiento.']];
+const gallery=['Corte láser en acrílico','Grabado en madera','Sublimación textil','Vinil decorativo','Medallas y reconocimientos','Impresión tabloide','Personalización en metal','Artículos promocionales','Señalización y branding'];
+const productGrid=document.getElementById('productGrid');
+if(productGrid) productGrid.innerHTML=products.map((p,i)=>`<article class="product"><figure><img loading="lazy" src="${url(photos[i])}" alt="Imagen ilustrativa de ${p[1]}"><figcaption><small>${p[0]}</small><h3>${p[1]}</h3><p>${p[2]}</p></figcaption></figure></article>`).join('');
+const galleryGrid=document.getElementById('galleryGrid');
+if(galleryGrid) galleryGrid.innerHTML=gallery.map((g,i)=>`<figure tabindex="0" role="button" aria-label="Ampliar ${g}" data-image="${url(photos[i],1200)}"><img loading="lazy" src="${url(photos[i])}" alt="Referencia visual: ${g}"><figcaption>${g}</figcaption></figure>`).join('');
+const box=document.getElementById('lightbox');
+if(galleryGrid&&box){galleryGrid.querySelectorAll('figure').forEach(f=>{const open=()=>{document.getElementById('largeImage').src=f.dataset.image;box.classList.add('open')};f.addEventListener('click',open);f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});document.querySelector('.close').addEventListener('click',()=>box.classList.remove('open'));box.addEventListener('click',e=>{if(e.target===box)box.classList.remove('open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')box.classList.remove('open')});}
+const form=document.getElementById('quoteForm');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const text=`Hola MOMA, quiero solicitar una cotización.\nNombre: ${d.get('nombre')}\nCorreo: ${d.get('correo')}\nTeléfono: ${d.get('telefono')}\nProyecto: ${d.get('mensaje')}`;window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener')});
+const menuButton=document.querySelector('.menu-toggle');
+const mobileNav=document.getElementById('menu-principal');
+function closeMobileMenu(){menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Abrir menú de navegación');mobileNav.classList.remove('is-open');}
+menuButton.addEventListener('click',()=>{const opening=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(opening));menuButton.setAttribute('aria-label',opening?'Cerrar menú de navegación':'Abrir menú de navegación');mobileNav.classList.toggle('is-open',opening);});
+mobileNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMobileMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobileMenu();});
+window.addEventListener('resize',()=>{if(window.innerWidth>900)closeMobileMenu();});
+  </script>
+ </body>
+</html>
