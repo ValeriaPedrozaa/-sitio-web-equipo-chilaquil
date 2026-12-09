@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros | MOMA Diseño Industrial</title>
+<link href="css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<header class="encabezado">
+
+<div class="logo">
+<img src="img/logo.jpg" alt="Logo MOMA" width="80">
+<h2>MOMA <small>DISEÑO INDUSTRIAL</small></h2>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="catalogo.html">Catálogo</a></li>
+<li><a href="galeria.html">Galería</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</nav>
+
+<a href="contacto.html" class="boton">Solicitar cotización</a>
+
+</header>
+
+
+<main>
+
+<section class="nosotros">
+
+<div class="imagen-nosotros">
+
+<img src="img/taller.jpg" alt="Taller de diseño industrial MOMA">
+
+</div>
+
+
+<div class="contenido-nosotros">
+
+<h4>NOSOTROS</h4>
+
+<h1>Fabricación con ideas propias.</h1>
+
+<p>
+MOMA es un taller de diseño industrial en Tuxtla Gutiérrez
+dedicado a convertir ideas en objetos.
+Combinamos tecnología de corte y grabado láser
+con técnicas de sublimación, vinil e impresión
+de gran formato para entregar piezas limpias,
+precisas y totalmente personalizadas.
+</p>
+
+<p>
+Tratamos cada proyecto como una pieza única,
+cuidando los detalles desde el primer boceto
+hasta el acabado final.
+</p>
+
+
+<div class="caracteristicas">
+
+<ul>
+<li>✓ Diseño asistido por computadora</li>
+<li>✓ Materiales de primera calidad</li>
+<li>✓ Entregas puntuales</li>
+<li>✓ Pedidos desde una pieza</li>
+</ul>
+
+</div>
+
+
+<div class="estadisticas">
+
+<div>
+<h2>+500</h2>
+<p>PROYECTOS ENTREGADOS</p>
+</div>
+
+<div>
+<h2>4</h2>
+<p>TÉCNICAS ESPECIALIZADAS</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+<p>MOMA Diseño Industrial</p>
+
+<address>
+Tuxtla Gutiérrez, Chiapas, México
+</address>
+
+<p>© 2026 MOMA. Todos los derechos reservados.</p>
+
+</footer>
+
+</body>
+</html>
