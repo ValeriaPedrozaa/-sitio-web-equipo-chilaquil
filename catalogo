@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Catálogo | Diseño Industrial</title>
+<link href="css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<header>
+<img src="img/logo.jpg" alt="Logo Diseño Industrial" width="150" height="150">
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="catalogo.html">Catálogo</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<h1>Catálogo de Diseño Industrial</h1>
+<p>Explora nuestros proyectos, productos y diseños innovadores.</p>
+</section>
+
+<section class="catalogo">
+
+<h2>Nuestros Diseños</h2>
+
+<article class="producto">
+<header>
+<h3>Diseño de Mobiliario</h3>
+</header>
+
+<img src="img/mobiliario.jpg" alt="Diseño de mobiliario" width="300">
+
+<p>
+Diseños de muebles modernos que combinan
+funcionalidad, creatividad y estética.
+</p>
+
+</article>
+
+<article class="producto">
+<header>
+<h3>Diseño de Iluminación</h3>
+</header>
+
+<img src="img/iluminacion.jpg" alt="Diseño de iluminación" width="300">
+
+<p>
+Lámparas y sistemas de iluminación
+con propuestas innovadoras y funcionales.
+</p>
+
+</article>
+
+<article class="producto">
+<header>
+<h3>Diseño de Productos</h3>
+</header>
+
+<img src="img/productos.jpg" alt="Diseño de productos" width="300">
+
+<p>
+Objetos de uso cotidiano diseñados
+para mejorar la experiencia del usuario.
+</p>
+
+</article>
+
+<article class="producto">
+<header>
+<h3>Diseño Sustentable</h3>
+</header>
+
+<img src="img/sustentable.jpg" alt="Diseño sustentable" width="300">
+
+<p>
+Proyectos desarrollados con materiales
+ecológicos y procesos responsables
+con el medio ambiente.
+</p>
+
+</article>
+
+</section>
+
+<aside>
+<h2>Explora nuestro catálogo</h2>
+<p>
+Conoce diferentes propuestas de diseño industrial
+que combinan innovación, funcionalidad y creatividad.
+</p>
+</aside>
+
+</main>
+
+<footer>
+<address>
+Contacto: disenoindustrial@correo.com
+</address>
+<p>© 2026 Diseño Industrial</p>
+</footer>
+
+</body>
+</html>
